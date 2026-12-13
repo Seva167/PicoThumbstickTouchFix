@@ -1,3 +1,7 @@
+<ins>English</ins> · [Русский](https://github.com/Seva167/PicoThumbstickTouchFix/blob/main/README.ru.md)
+
+---
+
 # Thumbstick touch gesture fix for pico 4 controllers.
 
 ## What is this?

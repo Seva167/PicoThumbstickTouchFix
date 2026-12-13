@@ -1,3 +1,7 @@
+[English](https://github.com/Seva167/PicoThumbstickTouchFix/blob/main/README.ru.md) · <ins>Русский</ins>
+
+---
+
 # Фикс сенсора касания на стике для pico 4.
 
 ## Что это?
