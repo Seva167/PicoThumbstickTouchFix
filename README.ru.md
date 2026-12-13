@@ -1,4 +1,4 @@
-[English](https://github.com/Seva167/PicoThumbstickTouchFix/blob/main/README.ru.md) · <ins>Русский</ins>
+[English](https://github.com/Seva167/PicoThumbstickTouchFix/blob/main/README.md) · <ins>Русский</ins>
 
 ---
 
