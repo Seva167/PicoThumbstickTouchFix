@@ -113,3 +113,7 @@ My friend found a somewhat simple way to fix this with a bit of solder.
   
   **Disassembling it should be roughly the same if not easier. After you've opened it, the thumbstick should be identical, so proceed with step 10**
 </details>
+
+## Credits
+  - Seva167 - repo and documentation
+  - HECU FOX - the fix itself
