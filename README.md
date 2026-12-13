@@ -14,6 +14,7 @@ My friend found a somewhat simple way to fix this with a bit of solder.
   - Flux
   - Solder
   - Tweezers (for ribbon cable)
+  - Pliers
   - PH00 or PH000 (Philips) screwdrivers (what works for you)
   - Steady hands
 
